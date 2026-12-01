@@ -38,7 +38,7 @@
     "@neo4j-antora/xref-hash-validator": "^0.1.4"
   },
   "devDependencies": {
-    "express": "^4.21.2",
+    "express": "5.2.1",
     "nodemon": "3.1.11"
   },
   "engines": {
