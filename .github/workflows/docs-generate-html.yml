@@ -17,7 +17,7 @@ permissions:
 # github.ref_name directly instead removes a second, redundant "which branch" box from
 # manual dispatch.
 #
-# Do not run this by hand. It has a workflow_dispatch trigger only because the API call that
+# Do not run this manually. It has a workflow_dispatch trigger only because the API call that
 # starts it needs one, and it must run as its own run so that its head_branch is the branch
 # being built (which docs-publish checks), so it cannot be a workflow_call either. To build
 # now, run docs-trigger-builds.yml from the branch instead; it works out the environments the
